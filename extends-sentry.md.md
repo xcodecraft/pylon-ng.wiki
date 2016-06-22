@@ -1,0 +1,3 @@
+```
+RavenSetting::setup($addr) ;
+```
