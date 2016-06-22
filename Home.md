@@ -20,7 +20,5 @@ pylon-ng 并不是一个典型的MVC框架!
 * [框架接口 ] (interface.md)
 
 
-[ 升级 ](https://github.com/xcodecraft/pylon-ng/blob/master/doc/guide/pylon_upgrade.md)
-
 ## status
-* 1.0-alpha
+* 0.14
