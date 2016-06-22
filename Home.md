@@ -16,6 +16,7 @@ pylon-ng 并不是一个典型的MVC框架!
 ```
 
 [使用指南] (guide.md)
+[升级指南 ] (upgrade.md)
 
 
 [ 升级 ](https://github.com/xcodecraft/pylon-ng/blob/master/doc/guide/pylon_upgrade.md)
