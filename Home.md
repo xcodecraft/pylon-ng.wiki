@@ -1,6 +1,6 @@
 #PYLONG-NG
 
-pylon-ng 并不是一个典型的MVC框架!
+**pylon-ng 是一个面向RESTFul风格的框架，并非MVC !**
 
 好的框架，应该是：
 
