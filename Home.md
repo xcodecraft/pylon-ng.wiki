@@ -18,7 +18,7 @@ pylon-ng 并不是一个典型的MVC框架!
 * [使用指南 ] (guide.md)
 * [升级指南 ] (upgrade.md)
 * [框架接口 ] (interface.md)
-
+* [rigger扩展] (rigger_extends.md)
 
 ## status
 * 0.14
