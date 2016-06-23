@@ -11,6 +11,16 @@
 
 ```
 
+## pylon_php
+
+```yaml
+              - !R.using
+                  path  : "${RIGGER}/extends/moduls/pylon.yaml"
+                  modul : "pylon_php"
+                  args  : !R.vars
+                      MOD_TAG     : "init"
+                      MOD_INCLUDE : "${PRJ_ROOT}/src/init:${BASE_INCLUDE}"
+```
 ## phpunit
 
 ```yaml
