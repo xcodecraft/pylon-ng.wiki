@@ -33,3 +33,5 @@
                   args  : !R.vars
                       TEST_INCLUDE : "${PRJ_ROOT}/test:${PRJ_ROOT}/src:${BASE_INCLUDE}"
 ```
+
+https://github.com/xcodecraft/pylon-ng/blob/master/src/rigger/pylon.yaml
