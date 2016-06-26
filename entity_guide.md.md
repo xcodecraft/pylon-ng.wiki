@@ -79,7 +79,7 @@ DB_PWD              : "password"
 
 # 4、测试用例
 
-```
+``` php
   class EntityTest  extends PHPUnit_Framework_TestCase
   {
       public function setUp() {
@@ -97,7 +97,13 @@ DB_PWD              : "password"
           SPU::bizCreate("MOPING","魔瓶");
   
           $xas->commit();
+
+          $obj = XQuery::obj()->list_spu_by_ukey("XUEPING") ;
+          $xas->commit();
+
       }
   }
 
 ```
+
+# 5、重复2到4步，直到完成需求
