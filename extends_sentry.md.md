@@ -20,13 +20,21 @@ RavenSetting::setup($dsn) ;
               - !R.vars
                   SENTRY_DSN   : "http://35f8fb3d32dd429593d3a4bbf38d9f0b:591f85fa3ad74b1a8693a2a9d0530bdd@status.demo.xcodecraft.cn/5"
 
+# dev,demo 使用base 下的 SENTRY_DSN
+      - !R.env
+          _name    : "dev"
+          _mix     : "define,_local_deploy,base,_base,_dev,speed_min,debug"
 
+      - !R.env
+          _name    : "demo"
+          _mix     : "define,_safe_deploy,_base,base,_demo,speed_min,debug"
+
+# online 重新设定 SENTRY_DSN
       - !R.env
           _name    : "online"
           _mix     : "define,_safe_deploy,_base,base,_online,speed_max,release"
           _res :
               - !R.vars
-                  BASE_DOMAIN : "plato.ayibang.cn"
                   SENTRY_DSN : "http://0e867af2247a4d10bfa3e0d89b61fa08:a49315d982054ce89f80d699bc21069a@status.xcodecraft.cn/3"
 ```
 
