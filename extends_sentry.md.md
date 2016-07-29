@@ -13,7 +13,7 @@ RavenSetting::setup($dsn) ;
 
 ## 在rigger-ng支持下使用
 
-```
+```yaml
       - !R.env
           _name    : "base"
           _res :
