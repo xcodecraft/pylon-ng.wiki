@@ -7,9 +7,7 @@
     */
     $queryDTO     = new CouponDTO;
     $queryDTO->id = $queryArr['id'];
-    $data               = \Pylon\db\dbquery::arrIns($couponQueryDTO, CouponDTO)
-                            ->table('coupon')
-                            ->fetchAll();
+    $data = dbquery::list_coupon_by_dto($queryDTO);
 ```
 ##### 2.等于，大于，小于，大于等于，小于等于 表达式说明
 ``` php
@@ -108,13 +106,16 @@
     * like 查询
     * 解析后的sql语句为 select * from coupon where name like '%xxx%'
     */
-    \Pylon\db\dbquery::arrIns($couponQueryDTO, CouponDTO)
-       ->db($this->dbContect)->table('coupon')->setCond('name',array('like','xxx'))->fetchAll();
+    $queryDTO     = new CouponDTO;
+    $queryDTO->id = 'like(xxx)';
+    $data = dbquery::list_coupon_by_dto($queryDTO);
+
 
     /**
     * notlike 查询
     * 解析后的sql语句为 select * from coupon where name not like '%xxx%'
     */
-    \Pylon\db\dbquery::arrIns($couponQueryDTO, CouponDTO)
-    ->db($this->dbContect)->table('coupon')->setCond('name',array('notlike','xxx'))->fetchAll();
+    $queryDTO     = new CouponDTO;
+    $queryDTO->id = '!like(xxx)';
+    $data = dbquery::list_coupon_by_dto($queryDTO);
 ```
