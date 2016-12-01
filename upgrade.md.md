@@ -7,14 +7,11 @@
 $obj         = XEntity::createIns(__CLASS__) ;
 ```
 
-XEntEnv 代替 XDaoUtls
+删除XDaoUtls 相关代码
 ```
-// XDaoUtls::simpleSetup($executer) ;
+ XDaoUtls::simpleSetup($executer) ;
 ```
 
-```
-XEntEnv::simpleSetup($executer);
-```
 
 ## WEB 入口
 
