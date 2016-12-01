@@ -25,6 +25,7 @@ XEntEnv::simpleSetup($executer);
   XSetting::$logTag    = XSetting::ensureEnv("USER") ;
   XSetting::$runPath   = XSetting::ensureEnv("RUN_PATH") ;
   XSetting::$respClass = "XHtmlResp" ;
+  XSetting::setupModel() ;
   XPylon::serving();
 ```
 
@@ -34,13 +35,7 @@ XEntEnv::simpleSetup($executer);
 * 拦截器设置
 * 实体环境设置
 ``` php
-  $host     = XEnv::get("DB_HOST") ;
-  $name     = XEnv::get("DB_NAME") ;
-  $user     = XEnv::get("DB_USER") ;
-  $pwd      = XEnv::get("DB_PWD" ) ;
-  $executer = new LZLExecutor($host,$user,$pwd,$name,
-					          FastSQLExecutor::SHORT_CONN,'utf8',"FastSQLExecutor");
-  XEntEnv::simpleSetup($executer) ;
+ 
   XAop::append_by_match_uri(".*", new AutoCommit());
 ```
 
