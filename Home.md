@@ -16,9 +16,9 @@
 ```
 
 * [使用指南](guide.md)
-* [升级指南 ] (upgrade.md)
-* [框架接口 ] (interface.md)
-* [rigger扩展] (rigger_extends.md)
-* [FAQ] (faq.md)
+* [升级指南](upgrade.md)
+* [框架接口](interface.md)
+* [rigger扩展](rigger_extends.md)
+* [FAQ](faq.md)
 ## status
-* 0.14
+* 0.21
