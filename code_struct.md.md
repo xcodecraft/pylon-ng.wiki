@@ -3,10 +3,10 @@
 _prj/
 _rg/
     _run.yaml  #运行配置
-    _dev.yaml
+    _dev.yaml. #开发配置
 conf/
-    options/
-    used/
+    tpls/. 　　#服务运行所需模板
+    used/　　　#conf 设定
 src/
     sys_api/
         bootstrap.php    # 
@@ -14,7 +14,7 @@ src/
         interceptor.php  #拦截器
         services/        #服务代码
     sys_console/
-    bizlogic/
+    bizlogic/　　　　　　　#逻辑层代码
     foundation/
 test/
     cases/
