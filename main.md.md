@@ -1,5 +1,16 @@
 # PYLON  WEB 框架
 
+## API
+``` php
+
+include "pylon/pylon.php" ;
+XSetting::$logMode  = XSetting::LOG_DEBUG_MODE ;
+//XSetting::$logMode   = XSetting::LOG_BENCHMARK_MODE ;
+XSetting::$prjName   = "rpts" ;
+XSetting::$logTag    = XSetting::ensureEnv("USER") ;
+XSetting::$runPath   = XSetting::ensureEnv("RUN_PATH") ;
+XPylon::serving();
+```
 ## WEB入口
 ``` php
 
