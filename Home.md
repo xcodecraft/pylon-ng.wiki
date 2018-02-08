@@ -9,7 +9,7 @@
 * 基于本质的抽象，稳定，易理解
 
 ## 快速开始
-```
+```shell
   mkdir ~/devspace ;
   git clone  git@github.com/xcodecraft/pylon-ng
   rg tpl -t ~/devspace/pylon-ng/src/template -o ~/devspace/<you-prj>
